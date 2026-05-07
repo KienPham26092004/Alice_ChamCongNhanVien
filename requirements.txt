@@ -1,0 +1,6 @@
+opencv-python
+Pillow
+deepface
+tf-keras
+mysql-connector-python
+numpy
